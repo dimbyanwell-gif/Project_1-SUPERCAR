@@ -1,0 +1,132 @@
+/* SUPERCAR — thème « Ivoire & Or » : sobre, éditorial, haut de gamme */
+:root{
+  --ink:#111318; --graphite:#1a1d24; --line:#e3ded3; --ivory:#f7f5f0; --paper:#fff;
+  --gold:#a8864a; --gold-2:#c9a96b; --text:#23262d; --muted:#6b6f78; --danger:#9b2c2c;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:400;color:var(--text);background:var(--ivory);line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.serif{font-family:var(--serif);font-weight:500;letter-spacing:.005em;color:var(--ink);line-height:1.15}
+h1{font-size:clamp(2.6rem,6vw,4.6rem)} h2{font-size:clamp(2rem,4vw,2.9rem)} h3{font-size:1.6rem}
+a{color:var(--gold);text-decoration:none} a:hover{color:var(--ink)}
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:1rem}
+.rule{width:48px;height:1px;background:var(--gold);margin:1.4rem 0}
+.text-muted-2{color:#9aa0ab}
+section.block{padding:clamp(4rem,9vw,7.5rem) 0}
+.bg-ink{background:var(--ink);color:#d8dbe1} .bg-ink h2,.bg-ink h3{color:#fff}
+.bg-paper{background:var(--paper)}
+
+/* ---- En-tête ---- */
+.site-header{position:fixed;inset:0 0 auto 0;z-index:1030;background:rgba(17,19,24,.0);transition:background .3s,box-shadow .3s}
+.site-header.solid,.site-header.always{background:rgba(17,19,24,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.07)}
+.site-header .navbar{padding-top:1.1rem;padding-bottom:1.1rem}
+.brand{font-family:var(--serif);font-size:1.7rem;font-weight:600;letter-spacing:.32em;color:#fff!important}
+.brand span{color:var(--gold-2)}
+.navbar .nav-link{color:#c9cdd5;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.5rem 1.1rem!important;position:relative}
+.navbar .nav-link:hover,.navbar .nav-link.active{color:#fff}
+.navbar .nav-link.active::after{content:"";position:absolute;left:1.1rem;right:1.1rem;bottom:.1rem;height:1px;background:var(--gold-2)}
+.icon-btn{background:none;border:0;color:#c9cdd5;padding:.25rem;line-height:1} .icon-btn:hover{color:#fff}
+.badge-count{position:absolute;top:-6px;right:-8px;background:var(--gold);color:#fff;border-radius:10px;font-size:.62rem;padding:1px 6px}
+.quick-search{background:var(--graphite);border-top:1px solid rgba(255,255,255,.07);padding:1rem 0}
+.quick-search input{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.25);color:#fff;font-size:1.1rem;padding:.6rem 0;outline:0}
+.quick-search input:focus{border-color:var(--gold-2)}
+.qs-results{position:absolute;left:12px;right:12px;top:100%;background:#fff;box-shadow:0 20px 40px rgba(0,0,0,.25);z-index:5;max-height:60vh;overflow:auto}
+.qs-results a{display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;color:var(--text);border-bottom:1px solid var(--line)}
+.qs-results a:hover{background:var(--ivory)} .qs-results img{width:72px;height:48px;object-fit:cover}
+.qs-results small{color:var(--muted)}
+
+/* ---- Boutons ---- */
+.btn{border-radius:0;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;padding:.95rem 1.8rem;transition:all .25s}
+.btn-sm{padding:.55rem 1.1rem;font-size:.7rem}
+.btn-gold{background:var(--gold);border:1px solid var(--gold);color:#fff} .btn-gold:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn-dark-s{background:var(--ink);border:1px solid var(--ink);color:#fff} .btn-dark-s:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn-outline-gold{border:1px solid var(--gold-2);color:var(--gold-2);background:transparent} .btn-outline-gold:hover{background:var(--gold-2);color:var(--ink)}
+.btn-line{border:1px solid var(--ink);color:var(--ink);background:transparent} .btn-line:hover{background:var(--ink);color:#fff}
+.btn-line-light{border:1px solid rgba(255,255,255,.5);color:#fff;background:transparent} .btn-line-light:hover{background:#fff;color:var(--ink)}
+
+/* ---- Hero ---- */
+.hero{min-height:100vh;display:flex;align-items:flex-end;color:#fff;position:relative;
+  background:linear-gradient(180deg,rgba(17,19,24,.55) 0%,rgba(17,19,24,.25) 40%,rgba(17,19,24,.9) 100%),url('../img/hero.jpg') center/cover}
+.hero .inner{padding:0 0 clamp(3rem,8vh,6rem);max-width:760px}
+.hero h1{color:#fff;font-weight:400}
+.hero h1 span{color:var(--gold-2);font-style:italic}
+.hero{background-size:cover;background-position:center}
+.hero p.lead{color:#d3d6dd;font-weight:300;font-size:1.15rem;max-width:520px}
+.page-hero{background:var(--ink);padding:9.5rem 0 4rem;color:#cfd3da}
+.page-hero h1{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem)}
+
+/* ---- Barre de recherche accueil ---- */
+.finder{background:var(--paper);box-shadow:0 30px 60px -30px rgba(17,19,24,.4);margin-top:-3.2rem;position:relative;z-index:2;padding:1.6rem 1.8rem}
+.finder label,.form-label{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.form-control,.form-select{border-radius:0;border:1px solid var(--line);padding:.8rem .95rem;background-color:#fff;font-size:.95rem}
+.form-control:focus,.form-select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(168,134,74,.15)}
+
+/* ---- Cartes voitures ---- */
+.car-card{background:var(--paper);border:1px solid var(--line);height:100%;display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s}
+.car-card:hover{box-shadow:0 24px 48px -28px rgba(17,19,24,.45);transform:translateY(-3px)}
+.car-card .ph{position:relative;aspect-ratio:3/2;overflow:hidden;background:#ddd}
+.car-card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.car-card:hover .ph img{transform:scale(1.04)}
+.tag{position:absolute;top:.8rem;left:.8rem;background:rgba(17,19,24,.85);color:#fff;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;padding:.3rem .65rem}
+.tag.sold{background:var(--danger)} .tag.res{background:var(--gold)}
+.car-card .body{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.car-card .marque{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.car-card h3{margin:.2rem 0 .6rem;font-size:1.55rem}
+.specs-inline{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.8rem;color:var(--muted);margin-bottom:1rem}
+.specs-inline span{display:inline-flex;align-items:center;gap:.35rem}
+.car-card .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:1rem}
+.price{font-family:var(--serif);font-size:1.6rem;color:var(--ink);font-weight:600}
+.fav-btn,.cmp-btn{background:none;border:1px solid var(--line);width:36px;height:36px;color:var(--muted);display:inline-grid;place-items:center;transition:all .2s}
+.fav-btn:hover,.cmp-btn:hover,.fav-btn.on,.cmp-btn.on{color:var(--gold);border-color:var(--gold)}
+.fav-btn.on svg{fill:var(--gold)}
+
+/* ---- Filtres ---- */
+.filters{background:var(--paper);border:1px solid var(--line);padding:1.4rem}
+.sticky-filters{position:sticky;top:96px}
+
+/* ---- Fiche ---- */
+.spec-table{width:100%;border-collapse:collapse} .spec-table th,.spec-table td{padding:.85rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.spec-table th{font-weight:400;color:var(--muted);width:46%}
+.big-price{font-family:var(--serif);font-size:3rem;font-weight:600;color:var(--ink)}
+.panel{background:var(--paper);border:1px solid var(--line);padding:1.8rem}
+
+/* ---- Features ---- */
+.feature{padding:2rem 0;border-top:1px solid var(--line)} .feature svg{color:var(--gold);margin-bottom:1rem}
+.bg-ink .feature{border-color:rgba(255,255,255,.12)}
+.step-no{font-family:var(--serif);font-size:3.4rem;color:var(--gold-2);line-height:1}
+.stat-n{font-family:var(--serif);font-size:3.2rem;color:#fff;line-height:1}
+.stat-l{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#9aa0ab}
+
+/* ---- Créneaux ---- */
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:.5rem}
+.slot input{display:none}
+.slot label{display:block;text-align:center;border:1px solid var(--line);padding:.6rem 0;cursor:pointer;font-size:.85rem;transition:all .15s}
+.slot input:checked+label{background:var(--ink);color:#fff;border-color:var(--ink)}
+.slot input:disabled+label{background:#f0eee9;color:#b5b2aa;text-decoration:line-through;cursor:not-allowed}
+
+/* ---- Pagination, alertes ---- */
+.pagination{--bs-pagination-border-radius:0;--bs-pagination-color:var(--ink);--bs-pagination-active-bg:var(--ink);--bs-pagination-active-border-color:var(--ink);--bs-pagination-hover-color:var(--gold);--bs-pagination-focus-color:var(--ink);--bs-pagination-focus-box-shadow:none}
+.alert{border-radius:0}
+#flash{position:relative;z-index:5}
+
+/* ---- Pied de page ---- */
+.site-footer{background:var(--ink);color:#aeb3bd;padding:5rem 0 1.5rem;font-size:.9rem}
+.site-footer h6{color:#fff;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:1.2rem}
+.site-footer a{color:#aeb3bd} .site-footer a:hover{color:var(--gold-2)} .site-footer li{margin-bottom:.5rem}
+.newsletter{display:flex;border-bottom:1px solid rgba(255,255,255,.3)}
+.newsletter input{flex:1;background:none;border:0;color:#fff;padding:.7rem 0;outline:0;min-width:0}
+.newsletter button{background:none;border:0;color:var(--gold-2);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+.footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-top:4rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.1);font-size:.78rem}
+
+/* ---- Accordéon FAQ ---- */
+.accordion{--bs-accordion-border-radius:0;--bs-accordion-inner-border-radius:0;--bs-accordion-btn-focus-box-shadow:none;--bs-accordion-active-bg:transparent;--bs-accordion-active-color:var(--ink);--bs-accordion-bg:transparent;--bs-accordion-border-color:var(--line)}
+.accordion-button{font-family:var(--serif);font-size:1.3rem}
+
+/* ---- Tablette / mobile ---- */
+@media (max-width:991.98px){
+  .site-header{background:rgba(17,19,24,.96)}
+  .navbar-collapse{padding:1rem 0 1.4rem} .navbar .nav-link.active::after{display:none}
+  .sticky-filters{position:static} .finder{margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
